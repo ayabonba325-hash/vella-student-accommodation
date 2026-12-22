@@ -1,34 +1,415 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#091a30">
-<meta name="description" content="Vella Student Accommodation is a Grade A student residence in Gqeberha Central for Nelson Mandela University students.">
+<meta name="description" content="Discover Vella Student Accommodation in Gqeberha Central, designed around student living at Nelson Mandela University.">
+
 <title>Vella Student Accommodation | Gqeberha</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* HOMEPAGE VIDEO BACKGROUND */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+  background: #091a30;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 16, 31, 0.86) 0%,
+    rgba(5, 16, 31, 0.57) 55%,
+    rgba(5, 16, 31, 0.30) 100%
+  );
+}
+
+/* Keep hero content above the video */
+.hero-copy,
+.hero-foot {
+  position: relative;
+  z-index: 2;
+}
+
+/* Demo identification */
+.concept-notice {
+  background: #f0e8d8;
+  color: #091a30;
+  text-align: center;
+  padding: 9px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+</style>
 </head>
+
 <body>
-<div class="topline"><span>2027 STUDENT ACCOMMODATION</span><a href="mailto:vella@suburbanrealty.co.za">ENQUIRIES OPEN <b>↗</b></a></div>
+
+<div class="concept-notice">
+DESIGN CONCEPT · PRESENTED FOR MANAGEMENT REVIEW
+</div>
+
+<div class="topline">
+<span>2027 STUDENT ACCOMMODATION</span>
+<a href="mailto:vella@suburbanrealty.co.za">ENQUIRIES OPEN <b>↗</b></a>
+</div>
+
 <header class="header">
-<a class="brand" href="#home"><span class="brand-icon">V</span><span><b>VELLA</b><small>STUDENT ACCOMMODATION</small></span></a>
+<a class="brand" href="#home">
+<span class="brand-icon">V</span>
+<span><b>VELLA</b><small>STUDENT ACCOMMODATION</small></span>
+</a>
+
 <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav><a href="#about">About</a><a href="#residence">The Residence</a><a href="#location">Location</a><a href="#funding">Funding</a><a href="#life">Student Life</a><a class="navbutton" href="#contact">Make an enquiry ↗</a></nav>
+
+<nav>
+<a href="#about">About</a>
+<a href="#residence">The Residence</a>
+<a href="#location">Location</a>
+<a href="#funding">Funding</a>
+<a href="#life">Student Life</a>
+<a class="navbutton" href="#contact">Make an enquiry ↗</a>
+</nav>
 </header>
+
 <main>
-<section class="hero" id="home"><div class="hero-bg"></div><div class="hero-shade"></div>
-<div class="hero-copy"><p class="eyebrow light">GQEBERHA CENTRAL · EASTERN CAPE</p><h1>A place to <i>belong.</i><br>A space to become.</h1><p class="lead">Modern, fully furnished student accommodation designed around your university journey at Nelson Mandela University.</p><div class="actions"><a class="gold-btn" href="#contact">Enquire about accommodation ↗</a><a class="underlink" href="#about">Discover Vella ↓</a></div></div>
-<div class="hero-foot"><span>GRADE A STUDENT RESIDENCE</span><span>STUDENT-FOCUSED LIVING</span><span>GQEBERHA · SOUTH AFRICA</span></div></section>
-<section class="section intro" id="about"><p class="kicker">01 / WELCOME TO VELLA</p><div class="two-col"><div><p class="eyebrow">MORE THAN A PLACE TO STAY</p><h2>Your university life<br>deserves a <i>good<br>foundation.</i></h2></div><div class="copy"><p class="big">Comfort, convenience and a student-focused environment in the heart of Gqeberha Central.</p><p>Renovated, fully furnished and created with student life in mind, Vella offers a calm setting where you can focus on your studies, connect with others and make the most of your university experience.</p><a class="underlink darklink" href="#residence">Explore the residence ↗</a></div></div><div class="stats"><div><b>GRADE A</b><span>Student residence</span></div><div><b>NMU</b><span>Student-focused living</span></div><div><b>GQEBERHA</b><span>Central location</span></div><div><b>2027</b><span>Enquiries welcome</span></div></div></section>
-<section class="section residence" id="residence"><p class="kicker">02 / THE RESIDENCE</p><div class="heading-row"><p class="eyebrow">THOUGHTFUL STUDENT LIVING</p><h2>Comfort in the details.<br><i>Room to focus.</i></h2></div><div class="photos"><article class="photo tall"><div class="placeholder"><span>ADD YOUR PHOTO</span><small>01 / BEDROOMS</small></div><h3>Furnished spaces</h3><p>Modern furniture and contemporary finishes.</p></article><article class="photo offset"><div class="placeholder"><span>ADD YOUR PHOTO</span><small>02 / SHARED SPACES</small></div><h3>A welcoming environment</h3><p>Spaces to settle in and feel at home.</p></article><article class="photo lower"><div class="placeholder"><span>ADD YOUR PHOTO</span><small>03 / STUDY</small></div><h3>Made for focus</h3><p>A quiet, study-friendly atmosphere.</p></article></div><p class="note">Replace these photo placeholders with approved Vella photographs.</p></section>
-<section class="statement"><div><p class="kicker light-kicker">THE VELLA EXPERIENCE</p><h2>Find your rhythm.<br><i>Make it count.</i></h2><p>University is about more than lectures. It is about building independence, finding your people and creating memories along the way.</p><a class="outline-btn" href="#life">Explore student life ↗</a></div></section>
-<section class="section location" id="location"><p class="kicker">03 / LOCATION & ACCESS</p><div class="two-col"><div><p class="eyebrow">CONNECTED TO YOUR EVERYDAY</p><h2>Central to<br>what <i>matters.</i></h2><p class="bodycopy">Located in Gqeberha Central, Vella puts everyday essentials within walking distance, with shuttle access available for travel to and from campus.</p><div class="points"><div><b>01</b><span><strong>Everyday convenience</strong><small>Shops, food outlets and daily essentials nearby.</small></span></div><div><b>02</b><span><strong>Campus connection</strong><small>Shuttle access for getting to and from Nelson Mandela University.</small></span></div><div><b>03</b><span><strong>City living</strong><small>A central Gqeberha setting for student life.</small></span></div></div></div><div><div class="map-placeholder"><div class="pin">V</div><b>VELLA</b><small>GQEBERHA CENTRAL</small><label>ADD VERIFIED ADDRESS / MAP</label></div><p class="note">Add the verified street address and map link once confirmed by management.</p></div></div></section>
-<section class="funding" id="funding"><div class="funding-inner"><div><p class="kicker light-kicker">04 / FUNDING & APPLICATIONS</p><p class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</p><h2>One residence.<br><i>Different ways to fund your stay.</i></h2><p class="fund-copy">Vella welcomes enquiries from students exploring NSFAS, bursary-funded and private cash-paying accommodation options. Funding and placement are subject to relevant approval processes and availability.</p><a class="gold-btn" href="#contact">Speak to the team ↗</a></div><div class="fund-options"><article><b>01</b><span><strong>NSFAS</strong><small>For students applying through NSFAS accommodation processes.</small></span></article><article><b>02</b><span><strong>Bursary-funded</strong><small>For students whose accommodation is supported by a bursary.</small></span></article><article><b>03</b><span><strong>Private / cash-paying</strong><small>For students making private accommodation arrangements.</small></span></article></div></div><p class="disclaimer">Mention of NSFAS or bursary accommodation does not guarantee funding, approval or placement. Confirm current requirements directly with Vella and the relevant funding provider.</p></section>
-<section class="section life" id="life"><p class="kicker">05 / STUDENT LIFE</p><div class="heading-row"><p class="eyebrow">CONNECTION & WELLNESS</p><h2>Life happens<br><i>outside the classroom.</i></h2></div><div class="life-grid"><div class="life-placeholder">ADD STUDENT LIFE PHOTO</div><div><p class="big">A student community is built through the moments you share.</p><p>Vella's student-focused initiatives include Residence Ambassador opportunities and wellness and sports activities, including initiatives associated with Suburban Digs.</p><div class="tags"><span>RESIDENCE AMBASSADORS</span><span>WELLNESS</span><span>SPORT & COMMUNITY</span></div></div></div></section>
-<section class="contact" id="contact"><div class="contact-inner"><p class="kicker light-kicker">06 / GET IN TOUCH</p><p class="eyebrow light">TAKE THE NEXT STEP</p><h2>Let's get you<br><i>settled.</i></h2><p>Interested in Vella Student Accommodation? Contact the team for current availability, application requirements, funding queries and the latest 2027 information.</p><div class="contact-links"><a href="mailto:vella@suburbanrealty.co.za"><small>GENERAL ENQUIRIES</small><b>vella@suburbanrealty.co.za</b><strong>↗</strong></a><a href="mailto:vellaaccomodation@gmail.com"><small>ALTERNATIVE CONTACT</small><b>vellaaccomodation@gmail.com</b><strong>↗</strong></a></div><p class="contact-note">For the latest application notices and updates, check Vella Student Accommodation's official Facebook page.</p></div></section>
+
+<!-- HOMEPAGE HERO WITH VELLA TOUR VIDEO -->
+<section class="hero" id="home">
+
+<div class="hero-bg">
+<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-building.jpg">
+<source src="assets/videos/vella-tour.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+</div>
+
+<div class="hero-shade"></div>
+
+<div class="hero-copy">
+<p class="eyebrow light">GQEBERHA CENTRAL · EASTERN CAPE</p>
+
+<h1>A place to <i>belong.</i><br>A space to become.</h1>
+
+<p class="lead">
+Modern, fully furnished student accommodation designed around your university journey at Nelson Mandela University.
+</p>
+
+<div class="actions">
+<a class="gold-btn" href="#contact">Enquire about accommodation ↗</a>
+<a class="underlink" href="#about">Discover Vella ↓</a>
+</div>
+</div>
+
+<div class="hero-foot">
+<span>GRADE A STUDENT RESIDENCE</span>
+<span>STUDENT-FOCUSED LIVING</span>
+<span>GQEBERHA · SOUTH AFRICA</span>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section intro" id="about">
+
+<p class="kicker">01 / WELCOME TO VELLA</p>
+
+<div class="two-col">
+<div>
+<p class="eyebrow">MORE THAN A PLACE TO STAY</p>
+<h2>Your university life<br>deserves a <i>good<br>foundation.</i></h2>
+</div>
+
+<div class="copy">
+<p class="big">Comfort, convenience and a student-focused environment in the heart of Gqeberha Central.</p>
+<p>Renovated, fully furnished and created with student life in mind, Vella offers a calm setting where you can focus on your studies, connect with others and make the most of your university experience.</p>
+<a class="underlink darklink" href="#residence">Explore the residence ↗</a>
+</div>
+</div>
+
+<div class="stats">
+<div><b>GRADE A</b><span>Student residence</span></div>
+<div><b>NMU</b><span>Student-focused living</span></div>
+<div><b>GQEBERHA</b><span>Central location</span></div>
+<div><b>2027</b><span>Enquiries welcome</span></div>
+</div>
+
+</section>
+
+<!-- RESIDENCE -->
+<section class="section residence" id="residence">
+
+<p class="kicker">02 / THE RESIDENCE</p>
+
+<div class="heading-row">
+<p class="eyebrow">THOUGHTFUL STUDENT LIVING</p>
+<h2>Comfort in the details.<br><i>Room to focus.</i></h2>
+</div>
+
+<div class="photos">
+
+<article class="photo tall">
+<div class="placeholder">
+<span>ADD YOUR PHOTO</span>
+<small>01 / BEDROOMS</small>
+</div>
+<h3>Furnished spaces</h3>
+<p>Modern furniture and contemporary finishes.</p>
+</article>
+
+<article class="photo offset">
+<div class="placeholder">
+<span>ADD YOUR PHOTO</span>
+<small>02 / SHARED SPACES</small>
+</div>
+<h3>A welcoming environment</h3>
+<p>Spaces to settle in and feel at home.</p>
+</article>
+
+<article class="photo lower">
+<div class="placeholder">
+<span>ADD YOUR PHOTO</span>
+<small>03 / STUDY</small>
+</div>
+<h3>Made for focus</h3>
+<p>A quiet, study-friendly atmosphere.</p>
+</article>
+
+</div>
+
+<p class="note">Replace these photo placeholders with approved Vella photographs.</p>
+
+</section>
+
+<!-- STATEMENT -->
+<section class="statement">
+<div>
+<p class="kicker light-kicker">THE VELLA EXPERIENCE</p>
+<h2>Find your rhythm.<br><i>Make it count.</i></h2>
+<p>University is about more than lectures. It is about building independence, finding your people and creating memories along the way.</p>
+<a class="outline-btn" href="#life">Explore student life ↗</a>
+</div>
+</section>
+
+<!-- LOCATION -->
+<section class="section location" id="location">
+
+<p class="kicker">03 / LOCATION & ACCESS</p>
+
+<div class="two-col">
+
+<div>
+<p class="eyebrow">CONNECTED TO YOUR EVERYDAY</p>
+<h2>Central to<br>what <i>matters.</i></h2>
+
+<p class="bodycopy">Located in Gqeberha Central, Vella puts everyday essentials within walking distance, with shuttle access available for travel to and from campus.</p>
+
+<div class="points">
+
+<div>
+<b>01</b>
+<span>
+<strong>Everyday convenience</strong>
+<small>Shops, food outlets and daily essentials nearby.</small>
+</span>
+</div>
+
+<div>
+<b>02</b>
+<span>
+<strong>Campus connection</strong>
+<small>Shuttle access for getting to and from Nelson Mandela University.</small>
+</span>
+</div>
+
+<div>
+<b>03</b>
+<span>
+<strong>City living</strong>
+<small>A central Gqeberha setting for student life.</small>
+</span>
+</div>
+
+</div>
+</div>
+
+<div>
+<div class="map-placeholder">
+<div class="pin">V</div>
+<b>VELLA</b>
+<small>GQEBERHA CENTRAL</small>
+<label>ADD VERIFIED ADDRESS / MAP</label>
+</div>
+<p class="note">Add the verified street address and map link once confirmed by management.</p>
+</div>
+
+</div>
+</section>
+
+<!-- FUNDING -->
+<section class="funding" id="funding">
+
+<div class="funding-inner">
+
+<div>
+<p class="kicker light-kicker">04 / FUNDING & APPLICATIONS</p>
+<p class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</p>
+<h2>One residence.<br><i>Different ways to fund your stay.</i></h2>
+
+<p class="fund-copy">Vella welcomes enquiries from students exploring NSFAS, bursary-funded and private cash-paying accommodation options. Funding and placement are subject to relevant approval processes and availability.</p>
+
+<a class="gold-btn" href="#contact">Speak to the team ↗</a>
+</div>
+
+<div class="fund-options">
+
+<article>
+<b>01</b>
+<span>
+<strong>NSFAS</strong>
+<small>For students applying through NSFAS accommodation processes.</small>
+</span>
+</article>
+
+<article>
+<b>02</b>
+<span>
+<strong>Bursary-funded</strong>
+<small>For students whose accommodation is supported by a bursary.</small>
+</span>
+</article>
+
+<article>
+<b>03</b>
+<span>
+<strong>Private / cash-paying</strong>
+<small>For students making private accommodation arrangements.</small>
+</span>
+</article>
+
+</div>
+</div>
+
+<p class="disclaimer">Mention of NSFAS or bursary accommodation does not guarantee funding, approval or placement. Confirm current requirements directly with Vella and the relevant funding provider.</p>
+
+</section>
+
+<!-- STUDENT LIFE -->
+<section class="section life" id="life">
+
+<p class="kicker">05 / STUDENT LIFE</p>
+
+<div class="heading-row">
+<p class="eyebrow">CONNECTION & WELLNESS</p>
+<h2>Life happens<br><i>outside the classroom.</i></h2>
+</div>
+
+<div class="life-grid">
+
+<div class="life-placeholder">ADD STUDENT LIFE PHOTO</div>
+
+<div>
+<p class="big">A student community is built through the moments you share.</p>
+<p>Vella's student-focused initiatives include Residence Ambassador opportunities and wellness and sports activities, including initiatives associated with Suburban Digs.</p>
+
+<div class="tags">
+<span>RESIDENCE AMBASSADORS</span>
+<span>WELLNESS</span>
+<span>SPORT & COMMUNITY</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<div class="contact-inner">
+
+<p class="kicker light-kicker">06 / GET IN TOUCH</p>
+<p class="eyebrow light">TAKE THE NEXT STEP</p>
+
+<h2>Let's get you<br><i>settled.</i></h2>
+
+<p>Interested in Vella Student Accommodation? Contact the team for current availability, application requirements, funding queries and the latest 2027 information.</p>
+
+<div class="contact-links">
+
+<a href="mailto:vella@suburbanrealty.co.za">
+<small>GENERAL ENQUIRIES</small>
+<b>vella@suburbanrealty.co.za</b>
+<strong>↗</strong>
+</a>
+
+<a href="mailto:vellaaccomodation@gmail.com">
+<small>ALTERNATIVE CONTACT</small>
+<b>vellaaccomodation@gmail.com</b>
+<strong>↗</strong>
+</a>
+
+</div>
+
+<p class="contact-note">For the latest application notices and updates, check Vella Student Accommodation's official Facebook page.</p>
+
+</div>
+</section>
+
 </main>
-<footer><a class="brand" href="#home"><span class="brand-icon">V</span><span><b>VELLA</b><small>STUDENT ACCOMMODATION</small></span></a><p>Gqeberha Central · Eastern Cape · South Africa</p><a href="#home">BACK TO TOP ↑</a><div class="footbottom"><span>© <span id="year"></span> Vella Student Accommodation.</span><span>YOUR SPACE. YOUR JOURNEY. YOUR FUTURE.</span></div></footer>
+
+<!-- FOOTER -->
+<footer>
+
+<a class="brand" href="#home">
+<span class="brand-icon">V</span>
+<span><b>VELLA</b><small>STUDENT ACCOMMODATION</small></span>
+</a>
+
+<p>Gqeberha Central · Eastern Cape · South Africa</p>
+
+<a href="#home">BACK TO TOP ↑</a>
+
+<div class="footbottom">
+<span>© <span id="year"></span> Vella Student Accommodation.</span>
+<span>YOUR SPACE. YOUR JOURNEY. YOUR FUTURE.</span>
+</div>
+
+</footer>
+
 <script src="script.js"></script>
-</body></html>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
